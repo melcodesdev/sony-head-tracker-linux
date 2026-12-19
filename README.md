@@ -1,5 +1,10 @@
 # Sony Head Tracker
 
+> **The Linux port is now part of the official project.** Sony Head Tracker
+> v3.0.0 and later include it, so get it from
+> [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker).
+> This fork keeps the history and the experimental AirPods probe.
+
 Use the motion sensors already inside compatible Sony headphones and earbuds as
 a real-time head tracker on Windows or macOS.
 
